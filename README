@@ -1,0 +1,8 @@
+This directory contains the matlab codes and data for the "quadratic formula-based nonlinear approximation" paper.
+
+The four cases correspond to the denoising cases in the second part of the numerical experiments. 
+(stickr.m is the file to generate the data). 
+
+The codes for Figures 4, 5, and 6 are also included and correspond to the respective figures.
+
+These codes are written by Dr. Ziqin HE.
